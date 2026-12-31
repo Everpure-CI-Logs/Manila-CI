@@ -1,0 +1,152 @@
+2026-12-31T21:20:51.301Z|00001|vlog|INFO|opened log file /var/log/ovn/ovn-controller.log
+2026-12-31T21:20:51.302Z|00002|reconnect|INFO|unix:/var/run/openvswitch/db.sock: connecting...
+2026-12-31T21:20:51.302Z|00003|reconnect|INFO|unix:/var/run/openvswitch/db.sock: connected
+2026-12-31T21:20:51.321Z|00004|main|INFO|OVN internal version is : [26.03.0-21.8.0-82.13]
+2026-12-31T21:20:51.321Z|00005|main|INFO|OVS IDL reconnected, force recompute.
+2026-12-31T21:20:51.321Z|00006|main|INFO|OVNSB IDL reconnected, force recompute.
+2026-12-31T21:20:51.322Z|00007|main|INFO|Setting flow table prefixes: ip_src, ip_dst, ipv6_src, ipv6_dst.
+2026-12-31T21:20:51.322Z|00008|ovn_util|INFO|statctrl: connecting to switch: "unix:/var/run/openvswitch/br-int.mgmt"
+2026-12-31T21:20:51.322Z|00009|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2026-12-31T21:20:51.322Z|00010|rconn|WARN|unix:/var/run/openvswitch/br-int.mgmt: connection failed (No such file or directory)
+2026-12-31T21:20:51.322Z|00011|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: waiting 1 seconds before reconnect
+2026-12-31T21:20:51.322Z|00012|ovn_util|INFO|pinctrl: connecting to switch: "unix:/var/run/openvswitch/br-int.mgmt"
+2026-12-31T21:20:51.322Z|00013|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2026-12-31T21:20:51.322Z|00014|rconn|WARN|unix:/var/run/openvswitch/br-int.mgmt: connection failed (No such file or directory)
+2026-12-31T21:20:51.322Z|00015|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: waiting 1 seconds before reconnect
+2026-12-31T21:20:52.322Z|00001|rconn(ovn_pinctrl0)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2026-12-31T21:20:52.323Z|00002|rconn(ovn_pinctrl0)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connected
+2026-12-31T21:20:52.323Z|00001|rconn(ovn_statctrl3)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2026-12-31T21:20:52.323Z|00002|rconn(ovn_statctrl3)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connected
+2026-12-31T21:25:00.505Z|00003|rconn(ovn_statctrl3)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connection closed by peer
+2026-12-31T21:25:00.505Z|00003|rconn(ovn_pinctrl0)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connection closed by peer
+2026-12-31T21:25:00.640Z|00016|memory|INFO|9908 kB peak resident set size after 249.3 seconds
+2026-12-31T21:25:00.640Z|00017|memory|INFO|idl-cells-Open_vSwitch:107
+2026-12-31T21:25:00.640Z|00018|jsonrpc|WARN|unix:/var/run/openvswitch/db.sock: send error: Broken pipe
+2026-12-31T21:25:00.640Z|00019|reconnect|WARN|unix:/var/run/openvswitch/db.sock: connection dropped (Broken pipe)
+2026-12-31T21:25:01.506Z|00004|rconn(ovn_pinctrl0)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2026-12-31T21:25:01.506Z|00004|rconn(ovn_statctrl3)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2026-12-31T21:25:01.507Z|00005|rconn(ovn_pinctrl0)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connected
+2026-12-31T21:25:01.507Z|00005|rconn(ovn_statctrl3)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connected
+2026-12-31T21:25:01.641Z|00020|reconnect|INFO|unix:/var/run/openvswitch/db.sock: connecting...
+2026-12-31T21:25:01.641Z|00021|reconnect|INFO|unix:/var/run/openvswitch/db.sock: connected
+2026-12-31T21:25:01.652Z|00022|reconnect|INFO|ssl:192.168.1.145:6642: connecting...
+2026-12-31T21:25:01.652Z|00023|reconnect|INFO|ssl:192.168.1.145:6642: connection attempt failed (Connection refused)
+2026-12-31T21:25:02.653Z|00024|reconnect|INFO|ssl:192.168.1.145:6642: connecting...
+2026-12-31T21:25:02.653Z|00025|reconnect|INFO|ssl:192.168.1.145:6642: connection attempt failed (Connection refused)
+2026-12-31T21:25:02.653Z|00026|reconnect|INFO|ssl:192.168.1.145:6642: waiting 2 seconds before reconnect
+2026-12-31T21:25:03.523Z|00027|main|INFO|Exiting ovn-controller, resource cleanup: True
+2026-12-31T21:25:03.679Z|00001|vlog|INFO|opened log file /var/log/ovn/ovn-controller.log
+2026-12-31T21:25:03.680Z|00002|reconnect|INFO|unix:/var/run/openvswitch/db.sock: connecting...
+2026-12-31T21:25:03.680Z|00003|reconnect|INFO|unix:/var/run/openvswitch/db.sock: connected
+2026-12-31T21:25:03.682Z|00004|main|INFO|OVN internal version is : [26.03.0-21.8.0-82.13]
+2026-12-31T21:25:03.682Z|00005|main|INFO|OVS IDL reconnected, force recompute.
+2026-12-31T21:25:03.685Z|00006|reconnect|INFO|ssl:192.168.1.145:6642: connecting...
+2026-12-31T21:25:03.685Z|00007|main|INFO|OVNSB IDL reconnected, force recompute.
+2026-12-31T21:25:03.685Z|00008|ovn_util|INFO|statctrl: connecting to switch: "unix:/var/run/openvswitch/br-int.mgmt"
+2026-12-31T21:25:03.685Z|00009|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2026-12-31T21:25:03.685Z|00010|ovn_util|INFO|pinctrl: connecting to switch: "unix:/var/run/openvswitch/br-int.mgmt"
+2026-12-31T21:25:03.685Z|00011|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2026-12-31T21:25:03.686Z|00001|rconn(ovn_statctrl3)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connected
+2026-12-31T21:25:03.686Z|00001|rconn(ovn_pinctrl0)|INFO|unix:/var/run/openvswitch/br-int.mgmt: connected
+2026-12-31T21:25:03.689Z|00012|reconnect|INFO|ssl:192.168.1.145:6642: connected
+2026-12-31T21:25:03.692Z|00013|ovn_util|INFO|features: connecting to switch: "unix:/var/run/openvswitch/br-int.mgmt"
+2026-12-31T21:25:03.692Z|00014|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2026-12-31T21:25:03.692Z|00015|features|INFO|OVS Feature: ct_zero_snat, state: supported
+2026-12-31T21:25:03.692Z|00016|features|INFO|OVS Feature: ct_flush, state: supported
+2026-12-31T21:25:03.692Z|00017|features|INFO|OVS Feature: dp_hash_l4_sym_support, state: supported
+2026-12-31T21:25:03.692Z|00018|main|INFO|OVS feature set changed, force recompute.
+2026-12-31T21:25:03.692Z|00019|ovn_util|INFO|ofctrl: connecting to switch: "unix:/var/run/openvswitch/br-int.mgmt"
+2026-12-31T21:25:03.692Z|00020|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: connecting...
+2026-12-31T21:25:03.692Z|00021|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: connected
+2026-12-31T21:25:03.692Z|00022|main|INFO|OVS OpenFlow connection reconnected,force recompute.
+2026-12-31T21:25:03.693Z|00023|rconn|INFO|unix:/var/run/openvswitch/br-int.mgmt: connected
+2026-12-31T21:25:03.693Z|00024|features|INFO|OVS Feature: meter_support, state: supported
+2026-12-31T21:25:03.693Z|00025|features|INFO|OVS Feature: group_support, state: supported
+2026-12-31T21:25:03.693Z|00026|features|INFO|OVS Feature: sample_action_with_registers, state: supported
+2026-12-31T21:25:03.693Z|00027|main|INFO|OVS feature set changed, force recompute.
+2026-12-31T21:25:03.706Z|00028|features|INFO|OVS Feature: ct_label_flush, state: supported
+2026-12-31T21:25:03.706Z|00029|main|INFO|OVS feature set changed, force recompute.
+2026-12-31T21:25:14.611Z|00030|memory|INFO|12744 kB peak resident set size after 10.9 seconds
+2026-12-31T21:25:14.611Z|00031|memory|INFO|idl-cells-OVN_Southbound:236 idl-cells-Open_vSwitch:191 ofctrl_desired_flow_usage-KB:6 ofctrl_installed_flow_usage-KB:4 ofctrl_sb_flow_ref_usage-KB:2
+2026-12-31T21:25:17.076Z|00032|binding|INFO|Claiming lport cr-lrp-0a02d203-490e-47a6-8510-acf8f581afae for this chassis.
+2026-12-31T21:25:17.076Z|00033|binding|INFO|cr-lrp-0a02d203-490e-47a6-8510-acf8f581afae: Claiming fa:16:3e:7a:eb:82 172.24.5.16/24
+2026-12-31T21:25:17.079Z|00034|binding|INFO|Setting lport cr-lrp-0a02d203-490e-47a6-8510-acf8f581afae up in Southbound
+2026-12-31T21:25:49.060Z|00035|memory_trim|INFO|Detected inactivity (last active 30002 ms ago): trimming memory
+2026-12-31T21:27:28.988Z|00036|memory_trim|INFO|Detected inactivity (last active 30002 ms ago): trimming memory
+2026-12-31T21:36:47.883Z|00037|binding|INFO|Claiming lport cr-lrp-eedc5940-c718-4176-9ed7-0563b4d9d8c9 for this chassis.
+2026-12-31T21:36:47.883Z|00038|binding|INFO|cr-lrp-eedc5940-c718-4176-9ed7-0563b4d9d8c9: Claiming fa:16:3e:d0:99:ef 172.24.5.242/24 2001:db8::183/64
+2026-12-31T21:36:47.886Z|00039|binding|INFO|Setting lport cr-lrp-eedc5940-c718-4176-9ed7-0563b4d9d8c9 up in Southbound
+2026-12-31T21:36:50.281Z|00040|binding|INFO|Claiming lport cr-lrp-58cb0efe-d8a0-4837-9d26-17fa97eff269 for this chassis.
+2026-12-31T21:36:50.281Z|00041|binding|INFO|cr-lrp-58cb0efe-d8a0-4837-9d26-17fa97eff269: Claiming fa:16:3e:23:6c:59 172.24.5.101/24 2001:db8::254/64
+2026-12-31T21:36:50.285Z|00042|binding|INFO|Setting lport cr-lrp-58cb0efe-d8a0-4837-9d26-17fa97eff269 up in Southbound
+2026-12-31T21:37:24.730Z|00043|memory_trim|INFO|Detected inactivity (last active 30001 ms ago): trimming memory
+2026-12-31T21:39:31.854Z|00044|binding|INFO|Claiming lport cr-lrp-bab63fe4-3de7-4e98-b8f9-92f29e70e8e1 for this chassis.
+2026-12-31T21:39:31.854Z|00045|binding|INFO|cr-lrp-bab63fe4-3de7-4e98-b8f9-92f29e70e8e1: Claiming fa:16:3e:e9:2b:2a 172.24.5.27/24 2001:db8::3ad/64
+2026-12-31T21:39:31.857Z|00046|binding|INFO|Setting lport cr-lrp-bab63fe4-3de7-4e98-b8f9-92f29e70e8e1 up in Southbound
+2026-12-31T21:39:34.234Z|00047|binding|INFO|Claiming lport cr-lrp-fa8b9c60-0cc7-46d1-ac5f-7f47360cfd60 for this chassis.
+2026-12-31T21:39:34.234Z|00048|binding|INFO|cr-lrp-fa8b9c60-0cc7-46d1-ac5f-7f47360cfd60: Claiming fa:16:3e:a8:eb:0c 172.24.5.125/24 2001:db8::7a/64
+2026-12-31T21:39:34.239Z|00049|binding|INFO|Setting lport cr-lrp-fa8b9c60-0cc7-46d1-ac5f-7f47360cfd60 up in Southbound
+2026-12-31T21:39:37.796Z|00050|binding|INFO|Claiming lport cr-lrp-770d3426-e0fd-43d2-a706-b20333be9cfa for this chassis.
+2026-12-31T21:39:37.796Z|00051|binding|INFO|cr-lrp-770d3426-e0fd-43d2-a706-b20333be9cfa: Claiming fa:16:3e:ac:04:61 172.24.5.159/24 2001:db8::64/64
+2026-12-31T21:39:37.801Z|00052|binding|INFO|Setting lport cr-lrp-770d3426-e0fd-43d2-a706-b20333be9cfa up in Southbound
+2026-12-31T21:40:04.987Z|00053|binding|INFO|Claiming lport 7cf81e0b-7370-490b-a468-82dd35466867 for this chassis.
+2026-12-31T21:40:04.987Z|00054|binding|INFO|7cf81e0b-7370-490b-a468-82dd35466867: Claiming fa:16:3e:af:5d:ca 10.1.0.24
+2026-12-31T21:40:04.995Z|00055|binding|INFO|Setting lport 7cf81e0b-7370-490b-a468-82dd35466867 ovn-installed in OVS
+2026-12-31T21:40:04.995Z|00056|binding|INFO|Setting lport 7cf81e0b-7370-490b-a468-82dd35466867 up in Southbound
+2026-12-31T21:40:05.793Z|00057|binding|INFO|Releasing lport 67b332f0-d611-49fb-bbf6-fa3637b6dca7 from this chassis (sb_readonly=0)
+2026-12-31T21:40:16.957Z|00058|memory|INFO|peak resident set size grew 54% in last 902.3 seconds, from 12744 kB to 19564 kB
+2026-12-31T21:40:16.957Z|00059|memory|INFO|idl-cells-OVN_Southbound:9589 idl-cells-Open_vSwitch:423 if_status_mgr_ifaces_state_usage-KB:1 if_status_mgr_ifaces_usage-KB:2 lflow-cache-entries-cache-expr:378 lflow-cache-entries-cache-matches:286 lflow-cache-size-KB:1801 local_datapath_usage-KB:2 ofctrl_desired_flow_usage-KB:525 ofctrl_installed_flow_usage-KB:394 ofctrl_sb_flow_ref_usage-KB:194
+2026-12-31T21:40:36.950Z|00060|memory_trim|INFO|Detected inactivity (last active 30002 ms ago): trimming memory
+2026-12-31T21:41:30.192Z|00002|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:af:5d:ca 10.1.0.24
+2026-12-31T21:41:33.065Z|00003|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:af:5d:ca 10.1.0.24
+2026-12-31T21:41:33.080Z|00004|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:af:5d:ca 10.1.0.24
+2026-12-31T21:41:52.454Z|00061|binding|INFO|Releasing lport 7cf81e0b-7370-490b-a468-82dd35466867 from this chassis (sb_readonly=0)
+2026-12-31T21:41:52.454Z|00062|binding|INFO|Setting lport 7cf81e0b-7370-490b-a468-82dd35466867 down in Southbound
+2026-12-31T21:41:52.455Z|00063|binding|INFO|Removing iface tap7cf81e0b-73 ovn-installed in OVS
+2026-12-31T21:41:56.967Z|00064|binding|INFO|Claiming lport cr-lrp-14d07eac-c956-4588-9b21-19c3fd9124dd for this chassis.
+2026-12-31T21:41:56.967Z|00065|binding|INFO|cr-lrp-14d07eac-c956-4588-9b21-19c3fd9124dd: Claiming fa:16:3e:59:60:1b 172.24.5.179/24 2001:db8::58/64
+2026-12-31T21:41:56.971Z|00066|binding|INFO|Setting lport cr-lrp-14d07eac-c956-4588-9b21-19c3fd9124dd up in Southbound
+2026-12-31T21:41:59.555Z|00067|binding|INFO|Claiming lport d2ac6844-729e-4b1b-844b-e8ae44b47624 for this chassis.
+2026-12-31T21:41:59.555Z|00068|binding|INFO|d2ac6844-729e-4b1b-844b-e8ae44b47624: Claiming fa:16:3e:2c:e5:98 10.1.0.23
+2026-12-31T21:41:59.561Z|00069|binding|INFO|Setting lport d2ac6844-729e-4b1b-844b-e8ae44b47624 ovn-installed in OVS
+2026-12-31T21:41:59.561Z|00070|binding|INFO|Setting lport d2ac6844-729e-4b1b-844b-e8ae44b47624 up in Southbound
+2026-12-31T21:41:59.779Z|00071|binding|INFO|Releasing lport 234d3db2-0954-4902-b081-6dff1ef23a69 from this chassis (sb_readonly=0)
+2026-12-31T21:41:59.878Z|00072|binding|INFO|Claiming lport a2bcb995-5467-4a2b-a440-9d99d7fef2cd for this chassis.
+2026-12-31T21:41:59.878Z|00073|binding|INFO|a2bcb995-5467-4a2b-a440-9d99d7fef2cd: Claiming fa:16:3e:c3:6f:d8 10.1.0.24
+2026-12-31T21:41:59.881Z|00074|binding|INFO|Setting lport a2bcb995-5467-4a2b-a440-9d99d7fef2cd ovn-installed in OVS
+2026-12-31T21:41:59.883Z|00075|binding|INFO|Setting lport a2bcb995-5467-4a2b-a440-9d99d7fef2cd up in Southbound
+2026-12-31T21:42:32.970Z|00076|memory_trim|INFO|Detected inactivity (last active 30004 ms ago): trimming memory
+2026-12-31T21:43:27.848Z|00005|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:c3:6f:d8 10.1.0.24
+2026-12-31T21:43:28.067Z|00006|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:2c:e5:98 10.1.0.23
+2026-12-31T21:43:30.895Z|00007|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:c3:6f:d8 10.1.0.24
+2026-12-31T21:43:30.906Z|00008|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:c3:6f:d8 10.1.0.24
+2026-12-31T21:43:31.043Z|00009|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:2c:e5:98 10.1.0.23
+2026-12-31T21:43:31.060Z|00010|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:2c:e5:98 10.1.0.23
+2026-12-31T21:44:11.869Z|00077|binding|INFO|Releasing lport a2bcb995-5467-4a2b-a440-9d99d7fef2cd from this chassis (sb_readonly=0)
+2026-12-31T21:44:11.869Z|00078|binding|INFO|Setting lport a2bcb995-5467-4a2b-a440-9d99d7fef2cd down in Southbound
+2026-12-31T21:44:11.871Z|00079|binding|INFO|Removing iface tapa2bcb995-54 ovn-installed in OVS
+2026-12-31T21:44:13.033Z|00080|binding|INFO|Releasing lport d2ac6844-729e-4b1b-844b-e8ae44b47624 from this chassis (sb_readonly=0)
+2026-12-31T21:44:13.033Z|00081|binding|INFO|Setting lport d2ac6844-729e-4b1b-844b-e8ae44b47624 down in Southbound
+2026-12-31T21:44:13.034Z|00082|binding|INFO|Removing iface tapd2ac6844-72 ovn-installed in OVS
+2026-12-31T21:44:17.463Z|00083|binding|INFO|Claiming lport cr-lrp-54afdad1-0e48-434f-8716-7162576d8988 for this chassis.
+2026-12-31T21:44:17.463Z|00084|binding|INFO|cr-lrp-54afdad1-0e48-434f-8716-7162576d8988: Claiming fa:16:3e:d5:5c:e6 172.24.5.153/24 2001:db8::17/64
+2026-12-31T21:44:17.470Z|00085|binding|INFO|Setting lport cr-lrp-54afdad1-0e48-434f-8716-7162576d8988 up in Southbound
+2026-12-31T21:44:19.920Z|00086|binding|INFO|Claiming lport 2b7afb01-186d-4c08-8e7f-6d505fa571b5 for this chassis.
+2026-12-31T21:44:19.920Z|00087|binding|INFO|2b7afb01-186d-4c08-8e7f-6d505fa571b5: Claiming fa:16:3e:94:6a:e8 10.1.0.27
+2026-12-31T21:44:19.927Z|00088|binding|INFO|Setting lport 2b7afb01-186d-4c08-8e7f-6d505fa571b5 ovn-installed in OVS
+2026-12-31T21:44:19.927Z|00089|binding|INFO|Setting lport 2b7afb01-186d-4c08-8e7f-6d505fa571b5 up in Southbound
+2026-12-31T21:44:20.093Z|00090|binding|INFO|Releasing lport 363be853-da2d-4cae-9e26-c7226f9f06ad from this chassis (sb_readonly=0)
+2026-12-31T21:44:53.033Z|00091|memory_trim|INFO|Detected inactivity (last active 30006 ms ago): trimming memory
+2026-12-31T21:45:47.292Z|00011|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:94:6a:e8 10.1.0.27
+2026-12-31T21:45:49.907Z|00012|pinctrl(ovn_pinctrl0)|INFO|DHCPOFFER fa:16:3e:94:6a:e8 10.1.0.27
+2026-12-31T21:45:49.921Z|00013|pinctrl(ovn_pinctrl0)|INFO|DHCPACK fa:16:3e:94:6a:e8 10.1.0.27
+2026-12-31T21:46:24.556Z|00092|binding|INFO|Releasing lport 2b7afb01-186d-4c08-8e7f-6d505fa571b5 from this chassis (sb_readonly=0)
+2026-12-31T21:46:24.556Z|00093|binding|INFO|Setting lport 2b7afb01-186d-4c08-8e7f-6d505fa571b5 down in Southbound
+2026-12-31T21:46:24.558Z|00094|binding|INFO|Removing iface tap2b7afb01-18 ovn-installed in OVS
+2026-12-31T21:46:32.307Z|00095|binding|INFO|Claiming lport cr-lrp-2764fa75-ff7c-496b-bce4-547c5d97747b for this chassis.
+2026-12-31T21:46:32.307Z|00096|binding|INFO|cr-lrp-2764fa75-ff7c-496b-bce4-547c5d97747b: Claiming fa:16:3e:73:2c:f3 172.24.5.18/24 2001:db8::229/64
+2026-12-31T21:46:32.312Z|00097|binding|INFO|Setting lport cr-lrp-2764fa75-ff7c-496b-bce4-547c5d97747b up in Southbound
+2026-12-31T21:46:34.579Z|00098|binding|INFO|Claiming lport cr-lrp-b5eebd9e-c055-4706-a36a-20069a0665b3 for this chassis.
+2026-12-31T21:46:34.579Z|00099|binding|INFO|cr-lrp-b5eebd9e-c055-4706-a36a-20069a0665b3: Claiming fa:16:3e:cb:bc:2d 172.24.5.152/24 2001:db8::11c/64
+2026-12-31T21:46:34.583Z|00100|binding|INFO|Setting lport cr-lrp-b5eebd9e-c055-4706-a36a-20069a0665b3 up in Southbound
+2026-12-31T21:47:09.209Z|00101|memory_trim|INFO|Detected inactivity (last active 30003 ms ago): trimming memory
