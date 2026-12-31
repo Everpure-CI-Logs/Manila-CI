@@ -1,0 +1,41 @@
+2026-12-31T15:53:03.331757Z 0 [System] [MY-015017] [Server] MySQL Server Initialization - start.
+2026-12-31T15:53:03.332879Z 0 [System] [MY-013169] [Server] /usr/sbin/mysqld (mysqld 8.4.13-0ubuntu0.26.04.1) initializing of server in progress as process 22274
+2026-12-31T15:53:03.332882Z 0 [System] [MY-015150] [Server] Server version with update: '8.4.13.1-0ubuntu0.26.04.1'
+2026-12-31T15:53:03.339055Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-12-31T15:53:03.591621Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-12-31T15:53:04.376912Z 6 [Warning] [MY-010453] [Server] root@localhost is created with an empty password ! Please consider switching off the --initialize-insecure option.
+2026-12-31T15:53:05.115665Z 6 [System] [MY-013172] [Server] Received SHUTDOWN from user boot. Shutting down mysqld (Version: 8.4.13-0ubuntu0.26.04.1).
+2026-12-31T15:53:08.253547Z 0 [System] [MY-015018] [Server] MySQL Server Initialization - end.
+2026-12-31T15:53:08.633780Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2026-12-31T15:53:08.864976Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.4.13-0ubuntu0.26.04.1) starting as process 22386
+2026-12-31T15:53:08.864981Z 0 [System] [MY-015150] [Server] Server version with update: '8.4.13.1-0ubuntu0.26.04.1'
+2026-12-31T15:53:08.872338Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-12-31T15:53:09.111109Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-12-31T15:53:09.359074Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2026-12-31T15:53:09.359097Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2026-12-31T15:53:09.383577Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '127.0.0.1' port: 33060, socket: /var/run/mysqld/mysqlx.sock
+2026-12-31T15:53:09.383612Z 0 [System] [MY-010931] [Server] /usr/sbin/mysqld: ready for connections. Version: '8.4.13-0ubuntu0.26.04.1'  socket: '/var/run/mysqld/mysqld.sock'  port: 3306  (Ubuntu).
+2026-12-31T15:55:59.862483Z 0 [System] [MY-013172] [Server] Received SHUTDOWN from user <via user signal>. Shutting down mysqld (Version: 8.4.13-0ubuntu0.26.04.1).
+2026-12-31T15:56:00.819005Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.4.13-0ubuntu0.26.04.1)  (Ubuntu).
+2026-12-31T15:56:00.819030Z 0 [System] [MY-015016] [Server] MySQL Server - end.
+2026-12-31T15:56:00.915161Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2026-12-31T15:56:01.154033Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.4.13-0ubuntu0.26.04.1) starting as process 46391
+2026-12-31T15:56:01.154038Z 0 [System] [MY-015150] [Server] Server version with update: '8.4.13.1-0ubuntu0.26.04.1'
+2026-12-31T15:56:01.159251Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-12-31T15:56:01.399381Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-12-31T15:56:01.605422Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2026-12-31T15:56:01.605458Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2026-12-31T15:56:01.629399Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '127.0.0.1' port: 33060, socket: /var/run/mysqld/mysqlx.sock
+2026-12-31T15:56:01.629458Z 0 [System] [MY-010931] [Server] /usr/sbin/mysqld: ready for connections. Version: '8.4.13-0ubuntu0.26.04.1'  socket: '/var/run/mysqld/mysqld.sock'  port: 3306  (Ubuntu).
+2026-12-31T15:56:04.335726Z 0 [System] [MY-013172] [Server] Received SHUTDOWN from user <via user signal>. Shutting down mysqld (Version: 8.4.13-0ubuntu0.26.04.1).
+2026-12-31T15:56:05.021774Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.4.13-0ubuntu0.26.04.1)  (Ubuntu).
+2026-12-31T15:56:05.021790Z 0 [System] [MY-015016] [Server] MySQL Server - end.
+2026-12-31T15:56:05.121105Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2026-12-31T15:56:05.356191Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.4.13-0ubuntu0.26.04.1) starting as process 46957
+2026-12-31T15:56:05.356200Z 0 [System] [MY-015150] [Server] Server version with update: '8.4.13.1-0ubuntu0.26.04.1'
+2026-12-31T15:56:05.361342Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-12-31T15:56:05.574257Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-12-31T15:56:05.766905Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2026-12-31T15:56:05.766929Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2026-12-31T15:56:05.789586Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '127.0.0.1' port: 33060, socket: /var/run/mysqld/mysqlx.sock
+2026-12-31T15:56:05.789637Z 0 [System] [MY-010931] [Server] /usr/sbin/mysqld: ready for connections. Version: '8.4.13-0ubuntu0.26.04.1'  socket: '/var/run/mysqld/mysqld.sock'  port: 3306  (Ubuntu).
