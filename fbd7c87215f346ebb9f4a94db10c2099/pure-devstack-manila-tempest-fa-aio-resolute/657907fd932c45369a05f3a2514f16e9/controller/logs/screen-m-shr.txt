@@ -1,0 +1,62 @@
+Jan 01 11:30:12.224524 np0000056564 systemd[1]: Started devstack@m-shr.service - Devstack devstack@m-shr.service.
+Jan 01 11:30:12.559605 np0000056564 manila-share[96193]: /opt/stack/data/venv/lib/python3.14/site-packages/dns/dnssecalgs/dsa.py:15: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+Jan 01 11:30:12.559605 np0000056564 manila-share[96193]:   key_cls = dsa.DSAPublicKey
+Jan 01 11:30:12.559839 np0000056564 manila-share[96193]: /opt/stack/data/venv/lib/python3.14/site-packages/dns/dnssecalgs/dsa.py:78: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+Jan 01 11:30:12.559839 np0000056564 manila-share[96193]:   key_cls = dsa.DSAPrivateKey
+Jan 01 11:30:12.561410 np0000056564 manila-share[96193]: /opt/stack/data/venv/lib/python3.14/site-packages/dns/dnssecalgs/dsa.py:15: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+Jan 01 11:30:12.561410 np0000056564 manila-share[96193]:   key_cls = dsa.DSAPublicKey
+Jan 01 11:30:12.561478 np0000056564 manila-share[96193]: /opt/stack/data/venv/lib/python3.14/site-packages/dns/dnssecalgs/dsa.py:78: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+Jan 01 11:30:12.561478 np0000056564 manila-share[96193]:   key_cls = dsa.DSAPrivateKey
+Jan 01 11:30:12.588505 np0000056564 manila-share[96193]: /opt/stack/data/venv/lib/python3.14/site-packages/futurist/_utils.py:34: EventletDeprecationWarning:
+Jan 01 11:30:12.588505 np0000056564 manila-share[96193]: Eventlet is deprecated. It is currently being maintained in bugfix mode, and
+Jan 01 11:30:12.588505 np0000056564 manila-share[96193]: we strongly recommend against using it for new projects.
+Jan 01 11:30:12.588505 np0000056564 manila-share[96193]: If you are already using Eventlet, we recommend migrating to a different
+Jan 01 11:30:12.588505 np0000056564 manila-share[96193]: framework.  For more detail see
+Jan 01 11:30:12.588505 np0000056564 manila-share[96193]: https://eventlet.readthedocs.io/en/latest/asyncio/migration.html
+Jan 01 11:30:12.588505 np0000056564 manila-share[96193]:   import eventlet as _eventlet  # noqa
+Jan 01 11:30:13.195161 np0000056564 manila-share[96193]: WARNING oslo.messaging._drivers.impl_rabbit [-] Quorum queues are disabled (rabbit_quorum_queue and rabbit_transient_quorum_queue set to False). rabbit_quorum_queue and rabbit_transient_quorum_queue will default to True in a future release, which needs the existing queues and exchanges to be removed first. RabbitMQ 4.3.0 and later refuse to create the transient non-exclusive queues this configuration declares.
+Jan 01 11:30:13.195714 np0000056564 manila-share[96193]: WARNING oslo.messaging._drivers.impl_rabbit [-] Quorum queues are disabled (rabbit_quorum_queue and rabbit_transient_quorum_queue set to False). rabbit_quorum_queue and rabbit_transient_quorum_queue will default to True in a future release, which needs the existing queues and exchanges to be removed first. RabbitMQ 4.3.0 and later refuse to create the transient non-exclusive queues this configuration declares.
+Jan 01 11:30:13.301216 np0000056564 manila-share[96193]: INFO oslo_service.periodic_task [-] Skipping periodic task update_share_usage_size because it is disabled
+Jan 01 11:30:13.304158 np0000056564 manila-share[96193]: CRITICAL manila [None req-69c92385-420c-4c8f-871c-b561e633e866 None None] Unhandled error: ModuleNotFoundError: No module named 'manila.share.drivers.everpure'
+Jan 01 11:30:13.304158 np0000056564 manila-share[96193]: ERROR manila Traceback (most recent call last):
+Jan 01 11:30:13.304158 np0000056564 manila-share[96193]: ERROR manila   File "/opt/stack/data/venv/bin/manila-share", line 6, in <module>
+Jan 01 11:30:13.304158 np0000056564 manila-share[96193]: ERROR manila     sys.exit(main())
+Jan 01 11:30:13.304158 np0000056564 manila-share[96193]: ERROR manila              ~~~~^^
+Jan 01 11:30:13.304158 np0000056564 manila-share[96193]: ERROR manila   File "/opt/stack/manila/manila/cmd/share.py", line 47, in main
+Jan 01 11:30:13.304158 np0000056564 manila-share[96193]: ERROR manila     server = service.Service.create(host=host,
+Jan 01 11:30:13.304158 np0000056564 manila-share[96193]: ERROR manila                                     service_name=backend,
+Jan 01 11:30:13.304158 np0000056564 manila-share[96193]: ERROR manila                                     binary='manila-share',
+Jan 01 11:30:13.304158 np0000056564 manila-share[96193]: ERROR manila                                     coordination=True)
+Jan 01 11:30:13.304158 np0000056564 manila-share[96193]: ERROR manila   File "/opt/stack/manila/manila/service.py", line 287, in create
+Jan 01 11:30:13.304158 np0000056564 manila-share[96193]: ERROR manila     service_obj = cls(host, binary, topic, manager,
+Jan 01 11:30:13.304158 np0000056564 manila-share[96193]: ERROR manila                       report_interval=report_interval,
+Jan 01 11:30:13.304158 np0000056564 manila-share[96193]: ERROR manila     ...<2 lines>...
+Jan 01 11:30:13.304158 np0000056564 manila-share[96193]: ERROR manila                       service_name=service_name,
+Jan 01 11:30:13.304158 np0000056564 manila-share[96193]: ERROR manila                       coordination=coordination)
+Jan 01 11:30:13.304158 np0000056564 manila-share[96193]: ERROR manila   File "/opt/stack/manila/manila/service.py", line 179, in __init__
+Jan 01 11:30:13.304158 np0000056564 manila-share[96193]: ERROR manila     self.manager = manager_class(host=self.host,
+Jan 01 11:30:13.304158 np0000056564 manila-share[96193]: ERROR manila                    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+Jan 01 11:30:13.304158 np0000056564 manila-share[96193]: ERROR manila                                  service_name=service_name,
+Jan 01 11:30:13.304158 np0000056564 manila-share[96193]: ERROR manila                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+Jan 01 11:30:13.304158 np0000056564 manila-share[96193]: ERROR manila                                  *args, **kwargs)
+Jan 01 11:30:13.304158 np0000056564 manila-share[96193]: ERROR manila                                  ^^^^^^^^^^^^^^^^
+Jan 01 11:30:13.304158 np0000056564 manila-share[96193]: ERROR manila   File "/opt/stack/manila/manila/share/manager.py", line 315, in __init__
+Jan 01 11:30:13.304158 np0000056564 manila-share[96193]: ERROR manila     self.driver = importutils.import_object(
+Jan 01 11:30:13.304823 np0000056564 manila-share[96193]: ERROR manila                   ~~~~~~~~~~~~~~~~~~~~~~~~~^
+Jan 01 11:30:13.304823 np0000056564 manila-share[96193]: ERROR manila         share_driver, private_storage=private_storage,
+Jan 01 11:30:13.304823 np0000056564 manila-share[96193]: ERROR manila         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Jan 01 11:30:13.304823 np0000056564 manila-share[96193]: ERROR manila         configuration=self.configuration,
+Jan 01 11:30:13.304823 np0000056564 manila-share[96193]: ERROR manila         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Jan 01 11:30:13.304823 np0000056564 manila-share[96193]: ERROR manila     )
+Jan 01 11:30:13.304823 np0000056564 manila-share[96193]: ERROR manila     ^
+Jan 01 11:30:13.304823 np0000056564 manila-share[96193]: ERROR manila   File "/opt/stack/data/venv/lib/python3.14/site-packages/oslo_utils/importutils.py", line 46, in import_object
+Jan 01 11:30:13.304823 np0000056564 manila-share[96193]: ERROR manila     return import_class(import_str)(*args, **kwargs)
+Jan 01 11:30:13.304823 np0000056564 manila-share[96193]: ERROR manila            ~~~~~~~~~~~~^^^^^^^^^^^^
+Jan 01 11:30:13.304823 np0000056564 manila-share[96193]: ERROR manila   File "/opt/stack/data/venv/lib/python3.14/site-packages/oslo_utils/importutils.py", line 31, in import_class
+Jan 01 11:30:13.304823 np0000056564 manila-share[96193]: ERROR manila     __import__(mod_str)
+Jan 01 11:30:13.304823 np0000056564 manila-share[96193]: ERROR manila     ~~~~~~~~~~^^^^^^^^^
+Jan 01 11:30:13.304823 np0000056564 manila-share[96193]: ERROR manila ModuleNotFoundError: No module named 'manila.share.drivers.everpure'
+Jan 01 11:30:13.304823 np0000056564 manila-share[96193]: ERROR manila 
+Jan 01 11:30:13.535490 np0000056564 systemd[1]: devstack@m-shr.service: Main process exited, code=exited, status=1/FAILURE
+Jan 01 11:30:13.535506 np0000056564 systemd[1]: devstack@m-shr.service: Failed with result 'exit-code'.
+Jan 01 11:30:13.535837 np0000056564 systemd[1]: devstack@m-shr.service: Consumed 1.298s CPU time over 1.311s wall clock time, 102.7M memory peak.

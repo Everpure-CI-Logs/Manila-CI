@@ -1,0 +1,45 @@
+2027-01-01 11:19:45.915 | stack.sh log /opt/stack/logs/devstacklog.txt.2027-01-01-111945
+2027-01-01 11:19:56.558 | Installing package prerequisites
+2027-01-01 11:22:11.905 | Starting RabbitMQ
+2027-01-01 11:22:36.575 | Installing OpenStack project source
+2027-01-01 11:24:52.155 | Installing Tempest
+2027-01-01 11:24:52.252 | Installing Manila Client
+2027-01-01 11:24:54.898 | Installing Manila
+2027-01-01 11:25:08.003 | Installing manila-tempest-plugin
+2027-01-01 11:25:14.973 | Configuring and starting MySQL
+2027-01-01 11:25:26.418 | Starting Keystone
+2027-01-01 11:26:05.560 | Configuring Glance
+2027-01-01 11:26:05.643 | Configuring Neutron
+2027-01-01 11:26:35.519 | Configuring placement
+2027-01-01 11:26:48.662 | Configuring Nova
+2027-01-01 11:27:01.298 | Configuring Manila
+2027-01-01 11:27:03.089 | Setting up backend_availability_zone option for any enabled backends that do not use the Generic driver and have not been set previously. Availability zones for the Generic driver must coincide with those created for Nova and Cinder.
+2027-01-01 11:27:03.690 | Initializing Manila
+2027-01-01 11:27:47.218 | Installing extra libraries
+2027-01-01 11:27:47.637 | Creating Manila entities for auth service
+2027-01-01 11:27:54.248 | Starting Nova API
+2027-01-01 11:27:57.335 | Starting OVN services
+2027-01-01 11:28:06.429 | Starting Neutron
+2027-01-01 11:28:10.633 | Starting Placement
+2027-01-01 11:28:13.179 | Creating initial neutron network elements
+2027-01-01 11:28:22.179 | Starting Nova
+2027-01-01 11:28:30.185 | Starting Glance
+2027-01-01 11:28:32.951 | Uploading images
+2027-01-01 11:28:37.288 | Creating Manila service flavor
+2027-01-01 11:28:37.543 | Creating Manila service security group
+2027-01-01 11:28:40.750 | Creating Manila service image
+2027-01-01 11:29:18.732 | Creating Manila service keypair
+2027-01-01 11:29:19.008 | Configure Samba server
+2027-01-01 11:29:19.015 | Configuring IPv6
+2027-01-01 11:29:19.032 | Starting Manila API
+2027-01-01 11:29:21.437 | Creating Manila default share type
+2027-01-01 11:29:22.748 | Creating Manila default share group type
+2027-01-01 11:29:23.030 | Creating Manila custom share types
+2027-01-01 11:29:23.278 | Manila UI is no longer enabled by default. Add enable_plugin manila-ui https://opendev.org/openstack/manila-ui to your local.conf file to enable Manila UI
+2027-01-01 11:29:30.167 | Initializing Tempest
+2027-01-01 11:30:00.374 | Installing Tempest Plugins
+2027-01-01 11:30:11.371 | Creating Manila service VMs for generic driver backends for which handlng of share servers is disabled.
+2027-01-01 11:30:11.427 | Starting rest of Manila services - scheduler, share and data
+2027-01-01 11:30:14.057 | Update Tempest config
+2027-01-01 11:30:14.172 | Allowing IPv4 and IPv6 access to NAS ports on the host
+2027-01-01 11:30:15.186 | stack.sh completed in 631 seconds.
