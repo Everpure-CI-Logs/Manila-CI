@@ -1,0 +1,135 @@
+2027-01-01T22:01:38.484Z|00001|vlog|INFO|opened log file /var/log/openvswitch/ovs-vswitchd.log
+2027-01-01T22:01:38.486Z|00002|ovs_numa|INFO|Discovered 8 CPU cores on NUMA node 0
+2027-01-01T22:01:38.486Z|00003|ovs_numa|INFO|Discovered 1 NUMA nodes and 8 CPU cores
+2027-01-01T22:01:38.486Z|00004|reconnect|INFO|unix:/var/run/openvswitch/db.sock: connecting...
+2027-01-01T22:01:38.486Z|00005|reconnect|INFO|unix:/var/run/openvswitch/db.sock: connected
+2027-01-01T22:01:38.489Z|00006|bridge|INFO|ovs-vswitchd (Open vSwitch) 3.7.1
+2027-01-01T22:01:42.670Z|00007|dpif_netlink|INFO|Datapath dispatch mode: per-cpu
+2027-01-01T22:01:42.671Z|00008|ofproto_dpif|INFO|system@ovs-system: Datapath supports recirculation
+2027-01-01T22:01:42.671Z|00009|ofproto_dpif|INFO|system@ovs-system: VLAN header stack length probed as 2
+2027-01-01T22:01:42.671Z|00010|ofproto_dpif|INFO|system@ovs-system: MPLS label stack length probed as 3
+2027-01-01T22:01:42.671Z|00011|ofproto_dpif|INFO|system@ovs-system: Datapath supports truncate action
+2027-01-01T22:01:42.671Z|00012|ofproto_dpif|INFO|system@ovs-system: Datapath supports unique flow ids
+2027-01-01T22:01:42.671Z|00013|ofproto_dpif|INFO|system@ovs-system: Datapath supports clone action
+2027-01-01T22:01:42.671Z|00014|ofproto_dpif|INFO|system@ovs-system: Max sample nesting level probed as 10
+2027-01-01T22:01:42.671Z|00015|ofproto_dpif|INFO|system@ovs-system: Datapath supports eventmask in conntrack action
+2027-01-01T22:01:42.671Z|00016|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_clear action
+2027-01-01T22:01:42.671Z|00017|ofproto_dpif|INFO|system@ovs-system: Max dp_hash algorithm probed to be 1
+2027-01-01T22:01:42.671Z|00018|ofproto_dpif|INFO|system@ovs-system: Datapath supports check_pkt_len action
+2027-01-01T22:01:42.671Z|00019|ofproto_dpif|INFO|system@ovs-system: Datapath supports timeout policy in conntrack action
+2027-01-01T22:01:42.671Z|00020|ofproto_dpif|INFO|system@ovs-system: Datapath supports explicit drop action
+2027-01-01T22:01:42.671Z|00021|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_zero_snat
+2027-01-01T22:01:42.671Z|00022|ofproto_dpif|INFO|system@ovs-system: Datapath supports add_mpls action
+2027-01-01T22:01:42.671Z|00023|ofproto_dpif|INFO|system@ovs-system: Datapath supports psample action
+2027-01-01T22:01:42.671Z|00024|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_state
+2027-01-01T22:01:42.671Z|00025|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_zone
+2027-01-01T22:01:42.671Z|00026|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_mark
+2027-01-01T22:01:42.671Z|00027|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_label
+2027-01-01T22:01:42.671Z|00028|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_state_nat
+2027-01-01T22:01:42.671Z|00029|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_orig_tuple
+2027-01-01T22:01:42.671Z|00030|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_orig_tuple6
+2027-01-01T22:01:42.671Z|00031|ofproto_dpif|INFO|system@ovs-system: Datapath does not support IPv6 ND Extensions
+2027-01-01T22:01:42.675Z|00032|ofproto_dpif_upcall|INFO|Overriding n-handler-threads to 8, setting n-revalidator-threads to 3
+2027-01-01T22:01:42.675Z|00033|ofproto_dpif_upcall|INFO|Starting 11 threads
+2027-01-01T22:01:42.683Z|00034|bridge|INFO|bridge br-int: added interface br-int on port 65534
+2027-01-01T22:01:42.684Z|00035|bridge|INFO|bridge br-int: using datapath ID 0000ea328339c69d
+2027-01-01T22:01:42.684Z|00036|connmgr|INFO|br-int: added service controller "punix:/var/run/openvswitch/br-int.mgmt"
+2027-01-01T22:01:48.489Z|00037|memory|INFO|12848 kB peak resident set size after 10.0 seconds
+2027-01-01T22:01:48.489Z|00038|memory|INFO|handlers:8 idl-cells-Open_vSwitch:107 ofconns:2 ports:1 revalidators:3 rules:4
+2027-01-01T22:05:41.970Z|00039|bridge|INFO|bridge br-int: deleted interface br-int on port 65534
+2027-01-01T22:05:42.671Z|00001|vlog|INFO|opened log file /var/log/openvswitch/ovs-vswitchd.log
+2027-01-01T22:05:42.672Z|00002|ovs_numa|INFO|Discovered 8 CPU cores on NUMA node 0
+2027-01-01T22:05:42.672Z|00003|ovs_numa|INFO|Discovered 1 NUMA nodes and 8 CPU cores
+2027-01-01T22:05:42.672Z|00004|reconnect|INFO|unix:/var/run/openvswitch/db.sock: connecting...
+2027-01-01T22:05:42.673Z|00005|reconnect|INFO|unix:/var/run/openvswitch/db.sock: connected
+2027-01-01T22:05:42.676Z|00006|ofproto_dpif|INFO|system@ovs-system: Datapath supports recirculation
+2027-01-01T22:05:42.676Z|00007|ofproto_dpif|INFO|system@ovs-system: VLAN header stack length probed as 2
+2027-01-01T22:05:42.676Z|00008|ofproto_dpif|INFO|system@ovs-system: MPLS label stack length probed as 3
+2027-01-01T22:05:42.676Z|00009|ofproto_dpif|INFO|system@ovs-system: Datapath supports truncate action
+2027-01-01T22:05:42.676Z|00010|ofproto_dpif|INFO|system@ovs-system: Datapath supports unique flow ids
+2027-01-01T22:05:42.676Z|00011|ofproto_dpif|INFO|system@ovs-system: Datapath supports clone action
+2027-01-01T22:05:42.676Z|00012|ofproto_dpif|INFO|system@ovs-system: Max sample nesting level probed as 10
+2027-01-01T22:05:42.676Z|00013|ofproto_dpif|INFO|system@ovs-system: Datapath supports eventmask in conntrack action
+2027-01-01T22:05:42.676Z|00014|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_clear action
+2027-01-01T22:05:42.676Z|00015|ofproto_dpif|INFO|system@ovs-system: Max dp_hash algorithm probed to be 1
+2027-01-01T22:05:42.676Z|00016|ofproto_dpif|INFO|system@ovs-system: Datapath supports check_pkt_len action
+2027-01-01T22:05:42.676Z|00017|ofproto_dpif|INFO|system@ovs-system: Datapath supports timeout policy in conntrack action
+2027-01-01T22:05:42.676Z|00018|ofproto_dpif|INFO|system@ovs-system: Datapath supports explicit drop action
+2027-01-01T22:05:42.676Z|00019|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_zero_snat
+2027-01-01T22:05:42.676Z|00020|ofproto_dpif|INFO|system@ovs-system: Datapath supports add_mpls action
+2027-01-01T22:05:42.676Z|00021|ofproto_dpif|INFO|system@ovs-system: Datapath supports psample action
+2027-01-01T22:05:42.676Z|00022|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_state
+2027-01-01T22:05:42.676Z|00023|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_zone
+2027-01-01T22:05:42.676Z|00024|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_mark
+2027-01-01T22:05:42.676Z|00025|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_label
+2027-01-01T22:05:42.677Z|00026|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_state_nat
+2027-01-01T22:05:42.677Z|00027|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_orig_tuple
+2027-01-01T22:05:42.677Z|00028|ofproto_dpif|INFO|system@ovs-system: Datapath supports ct_orig_tuple6
+2027-01-01T22:05:42.677Z|00029|ofproto_dpif|INFO|system@ovs-system: Datapath does not support IPv6 ND Extensions
+2027-01-01T22:05:42.677Z|00030|ofproto_dpif_upcall|INFO|Overriding n-handler-threads to 8, setting n-revalidator-threads to 3
+2027-01-01T22:05:42.677Z|00031|ofproto_dpif_upcall|INFO|Starting 11 threads
+2027-01-01T22:05:42.678Z|00032|bridge|INFO|bridge br-int: added interface br-int on port 65534
+2027-01-01T22:05:42.678Z|00033|bridge|INFO|bridge br-int: using datapath ID 0000ea328339c69d
+2027-01-01T22:05:42.678Z|00034|connmgr|INFO|br-int: added service controller "punix:/var/run/openvswitch/br-int.mgmt"
+2027-01-01T22:05:42.679Z|00035|bridge|INFO|ovs-vswitchd (Open vSwitch) 3.7.1
+2027-01-01T22:05:42.834Z|00036|bridge|INFO|bridge br-ex: added interface br-ex on port 65534
+2027-01-01T22:05:42.834Z|00037|bridge|INFO|bridge br-ex: using datapath ID 0000ea12f7aaa440
+2027-01-01T22:05:42.834Z|00038|connmgr|INFO|br-ex: added service controller "punix:/var/run/openvswitch/br-ex.mgmt"
+2027-01-01T22:05:52.679Z|00039|memory|INFO|14200 kB peak resident set size after 10.0 seconds
+2027-01-01T22:05:52.679Z|00040|memory|INFO|handlers:8 idl-cells-Open_vSwitch:199 ofconns:4 ports:2 revalidators:3 rules:34
+2027-01-01T22:05:55.175Z|00041|connmgr|INFO|br-int<->unix#5: 26 flow_mods 10 s ago (25 adds, 1 deletes)
+2027-01-01T22:05:58.939Z|00042|bridge|INFO|bridge br-int: added interface patch-br-int-to-provnet-266bcf57-3faa-4bd7-b930-afa59cd43429 on port 1
+2027-01-01T22:05:58.939Z|00043|bridge|INFO|bridge br-ex: added interface patch-provnet-266bcf57-3faa-4bd7-b930-afa59cd43429-to-br-int on port 1
+2027-01-01T22:06:55.176Z|00044|connmgr|INFO|br-int<->unix#5: 689 flow_mods in the 2 s starting 56 s ago (669 adds, 18 deletes, 2 modifications)
+2027-01-01T22:17:30.475Z|00045|connmgr|INFO|br-int<->unix#5: 1401 flow_mods in the 9 s starting 10 s ago (1360 adds, 32 deletes, 9 modifications)
+2027-01-01T22:17:53.544Z|00046|bridge|WARN|could not open network device tap726347ab-52 (No such device)
+2027-01-01T22:17:53.548Z|00047|bridge|INFO|bridge br-int: added interface tap726347ab-52 on port 2
+2027-01-01T22:17:54.358Z|00048|bridge|INFO|bridge br-int: added interface tapcc8a1630-00 on port 3
+2027-01-01T22:18:30.475Z|00049|connmgr|INFO|br-int<->unix#5: 128 flow_mods in the 2 s starting 36 s ago (107 adds, 21 deletes)
+2027-01-01T22:19:09.428Z|00050|bridge|WARN|could not open network device tap5d093fce-82 (No such device)
+2027-01-01T22:19:09.432Z|00051|bridge|INFO|bridge br-int: added interface tap5d093fce-82 on port 4
+2027-01-01T22:19:09.635Z|00052|bridge|INFO|bridge br-int: added interface tap63f86e29-50 on port 5
+2027-01-01T22:19:30.476Z|00053|connmgr|INFO|br-int<->unix#5: 1551 flow_mods in the 25 s starting 29 s ago (1480 adds, 62 deletes, 9 modifications)
+2027-01-01T22:19:49.166Z|00054|bridge|INFO|bridge br-int: deleted interface tap726347ab-52 on port 2
+2027-01-01T22:19:49.169Z|00055|bridge|WARN|could not open network device tap726347ab-52 (No such device)
+2027-01-01T22:19:49.199Z|00056|bridge|INFO|bridge br-int: deleted interface tapcc8a1630-00 on port 3
+2027-01-01T22:19:56.655Z|00057|bridge|WARN|could not open network device tap098683d1-aa (No such device)
+2027-01-01T22:19:56.661Z|00058|bridge|INFO|bridge br-int: added interface tap098683d1-aa on port 6
+2027-01-01T22:19:56.917Z|00059|bridge|INFO|bridge br-int: added interface tap0be5e908-80 on port 7
+2027-01-01T22:20:30.475Z|00060|connmgr|INFO|br-int<->unix#5: 1284 flow_mods in the 13 s starting 44 s ago (640 adds, 641 deletes, 3 modifications)
+2027-01-01T22:21:30.475Z|00061|connmgr|INFO|br-int<->unix#5: 1750 flow_mods in the 34 s starting 46 s ago (874 adds, 870 deletes, 6 modifications)
+2027-01-01T22:21:31.908Z|00062|bridge|INFO|bridge br-int: deleted interface tap5d093fce-82 on port 4
+2027-01-01T22:21:31.911Z|00063|bridge|WARN|could not open network device tap5d093fce-82 (No such device)
+2027-01-01T22:21:31.932Z|00064|bridge|INFO|bridge br-int: deleted interface tap63f86e29-50 on port 5
+2027-01-01T22:22:00.770Z|00065|bridge|INFO|bridge br-int: deleted interface tap098683d1-aa on port 6
+2027-01-01T22:22:00.775Z|00066|bridge|WARN|could not open network device tap098683d1-aa (No such device)
+2027-01-01T22:22:00.795Z|00067|bridge|INFO|bridge br-int: deleted interface tap0be5e908-80 on port 7
+2027-01-01T22:22:09.986Z|00068|bridge|WARN|could not open network device tap77ae216f-8d (No such device)
+2027-01-01T22:22:09.990Z|00069|bridge|INFO|bridge br-int: added interface tap77ae216f-8d on port 8
+2027-01-01T22:22:10.196Z|00070|bridge|INFO|bridge br-int: added interface tap12195c42-50 on port 9
+2027-01-01T22:22:10.522Z|00071|bridge|WARN|could not open network device tap0f0ffb97-91 (No such device)
+2027-01-01T22:22:10.525Z|00072|bridge|INFO|bridge br-int: added interface tap0f0ffb97-91 on port 10
+2027-01-01T22:22:30.475Z|00073|connmgr|INFO|br-int<->unix#5: 2853 flow_mods in the 42 s starting 58 s ago (750 adds, 2100 deletes, 3 modifications)
+2027-01-01T22:23:55.146Z|00074|connmgr|INFO|br-int<->unix#5: 4 flow_mods 10 s ago (4 adds)
+2027-01-01T22:24:14.485Z|00075|bridge|INFO|bridge br-int: deleted interface tap0f0ffb97-91 on port 10
+2027-01-01T22:24:14.489Z|00076|bridge|WARN|could not open network device tap0f0ffb97-91 (No such device)
+2027-01-01T22:24:15.704Z|00077|bridge|INFO|bridge br-int: deleted interface tap77ae216f-8d on port 8
+2027-01-01T22:24:15.707Z|00078|bridge|WARN|could not open network device tap77ae216f-8d (No such device)
+2027-01-01T22:24:15.738Z|00079|bridge|INFO|bridge br-int: deleted interface tap12195c42-50 on port 9
+2027-01-01T22:24:22.605Z|00080|bridge|WARN|could not open network device taped0c55e1-9c (No such device)
+2027-01-01T22:24:22.608Z|00081|bridge|INFO|bridge br-int: added interface taped0c55e1-9c on port 11
+2027-01-01T22:24:22.814Z|00082|bridge|INFO|bridge br-int: added interface tapfaf9d849-d0 on port 12
+2027-01-01T22:24:55.146Z|00083|connmgr|INFO|br-int<->unix#5: 1427 flow_mods in the 29 s starting 58 s ago (678 adds, 746 deletes, 3 modifications)
+2027-01-01T22:26:02.359Z|00084|connmgr|INFO|br-int<->unix#5: 20 flow_mods in the 5 s starting 10 s ago (12 adds, 8 deletes)
+2027-01-01T22:26:40.946Z|00085|bridge|INFO|bridge br-int: deleted interface taped0c55e1-9c on port 11
+2027-01-01T22:26:40.949Z|00086|bridge|WARN|could not open network device taped0c55e1-9c (No such device)
+2027-01-01T22:26:40.971Z|00087|bridge|INFO|bridge br-int: deleted interface tapfaf9d849-d0 on port 12
+2027-01-01T22:26:49.814Z|00088|bridge|WARN|could not open network device tap162c6171-e5 (No such device)
+2027-01-01T22:26:49.818Z|00089|bridge|INFO|bridge br-int: added interface tap162c6171-e5 on port 13
+2027-01-01T22:26:50.025Z|00090|bridge|INFO|bridge br-int: added interface tap56b15d05-30 on port 14
+2027-01-01T22:27:02.359Z|00091|connmgr|INFO|br-int<->unix#5: 1281 flow_mods in the 12 s starting 21 s ago (637 adds, 641 deletes, 3 modifications)
+2027-01-01T22:28:35.692Z|00092|connmgr|INFO|br-int<->unix#5: 4 flow_mods 10 s ago (4 adds)
+2027-01-01T22:28:48.807Z|00093|bridge|INFO|bridge br-int: deleted interface tap162c6171-e5 on port 13
+2027-01-01T22:28:48.810Z|00094|bridge|WARN|could not open network device tap162c6171-e5 (No such device)
+2027-01-01T22:28:48.828Z|00095|bridge|INFO|bridge br-int: deleted interface tap56b15d05-30 on port 14
+2027-01-01T22:29:35.692Z|00096|connmgr|INFO|br-int<->unix#5: 1484 flow_mods in the 9 s starting 50 s ago (34 adds, 1450 deletes)
