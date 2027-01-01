@@ -1,0 +1,14 @@
+Jan 01 11:28:11.464010 np0000056565 systemd[1]: Started devstack@n-novnc-cell1.service - Devstack devstack@n-novnc-cell1.service.
+Jan 01 11:28:12.312926 np0000056565 nova-novncproxy[83108]: /opt/stack/data/venv/lib/python3.14/site-packages/cursive/signature_utils.py:47: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+Jan 01 11:28:12.312926 np0000056565 nova-novncproxy[83108]:   | dsa.DSAPublicKey
+Jan 01 11:28:12.313210 np0000056565 nova-novncproxy[83108]: /opt/stack/data/venv/lib/python3.14/site-packages/cursive/signature_utils.py:54: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+Jan 01 11:28:12.313210 np0000056565 nova-novncproxy[83108]:   dsa.DSAPublicKey,
+Jan 01 11:28:12.313210 np0000056565 nova-novncproxy[83108]: /opt/stack/data/venv/lib/python3.14/site-packages/cursive/signature_utils.py:302: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+Jan 01 11:28:12.313210 np0000056565 nova-novncproxy[83108]:   dsa.DSAPublicKey,  # type: ignore[type-abstract]
+Jan 01 11:28:12.579095 np0000056565 nova-novncproxy[83108]: Quorum queues are disabled (rabbit_quorum_queue and rabbit_transient_quorum_queue set to False). rabbit_quorum_queue and rabbit_transient_quorum_queue will default to True in a future release, which needs the existing queues and exchanges to be removed first. RabbitMQ 4.3.0 and later refuse to create the transient non-exclusive queues this configuration declares.
+Jan 01 11:28:12.579651 np0000056565 nova-novncproxy[83108]: Quorum queues are disabled (rabbit_quorum_queue and rabbit_transient_quorum_queue set to False). rabbit_quorum_queue and rabbit_transient_quorum_queue will default to True in a future release, which needs the existing queues and exchanges to be removed first. RabbitMQ 4.3.0 and later refuse to create the transient non-exclusive queues this configuration declares.
+Jan 01 11:28:12.581680 np0000056565 nova-novncproxy[83108]: INFO nova.console.websocketproxy [-] WebSocket server settings:
+Jan 01 11:28:12.581755 np0000056565 nova-novncproxy[83108]: INFO nova.console.websocketproxy [-]   - Listen on 0.0.0.0:6080
+Jan 01 11:28:12.581839 np0000056565 nova-novncproxy[83108]: INFO nova.console.websocketproxy [-]   - Web server (no directory listings). Web root: /usr/share/novnc
+Jan 01 11:28:12.581925 np0000056565 nova-novncproxy[83108]: INFO nova.console.websocketproxy [-]   - No SSL/TLS support (no cert file)
+Jan 01 11:28:12.582127 np0000056565 nova-novncproxy[83108]: INFO nova.console.websocketproxy [-]   - proxying from 0.0.0.0:6080 to None:None
