@@ -1,0 +1,38 @@
+2027-01-01T14:03:31.939Z|00001|vlog|INFO|opened log file /var/log/ovn/ovn-northd.log
+2027-01-01T14:03:31.939Z|00002|ovn_northd|INFO|OVN internal version is : [26.03.0-21.8.0-82.13]
+2027-01-01T14:03:31.940Z|00003|reconnect|INFO|unix:/var/run/ovn/ovnnb_db.sock: connecting...
+2027-01-01T14:03:31.940Z|00004|reconnect|INFO|unix:/var/run/ovn/ovnnb_db.sock: connected
+2027-01-01T14:03:31.940Z|00005|ovn_northd|INFO|OVN NB IDL reconnected, force recompute.
+2027-01-01T14:03:31.940Z|00006|reconnect|INFO|unix:/var/run/ovn/ovnsb_db.sock: connecting...
+2027-01-01T14:03:31.940Z|00007|reconnect|INFO|unix:/var/run/ovn/ovnsb_db.sock: connected
+2027-01-01T14:03:31.940Z|00008|ovn_northd|INFO|OVN SB IDL reconnected, force recompute.
+2027-01-01T14:03:31.946Z|00009|ovn_northd|INFO|ovn-northd lock acquired. This ovn-northd instance is now active.
+2027-01-01T14:03:31.950Z|00010|memory_trim|INFO|Detected inactivity (last active 0 ms ago): trimming memory
+2027-01-01T14:04:01.955Z|00011|memory|INFO|8672 kB peak resident set size after 30.0 seconds
+2027-01-01T14:04:01.955Z|00012|memory|INFO|idl-cells-OVN_Northbound:12 idl-cells-OVN_Southbound:189
+2027-01-01T14:04:01.955Z|00013|memory_trim|INFO|Detected inactivity (last active 30005 ms ago): trimming memory
+2027-01-01T14:07:53.958Z|00014|ovn_parallel_hmap|INFO|Setting thread count to 0
+2027-01-01T14:07:54.336Z|00001|vlog|INFO|opened log file /var/log/ovn/ovn-northd.log
+2027-01-01T14:07:54.336Z|00002|ovn_northd|INFO|OVN internal version is : [26.03.0-21.8.0-82.13]
+2027-01-01T14:07:54.337Z|00003|reconnect|INFO|unix:/var/run/ovn/ovnnb_db.sock: connecting...
+2027-01-01T14:07:54.337Z|00004|reconnect|INFO|unix:/var/run/ovn/ovnnb_db.sock: connection attempt failed (No such file or directory)
+2027-01-01T14:07:54.337Z|00005|ovn_northd|INFO|OVN NB IDL reconnected, force recompute.
+2027-01-01T14:07:54.337Z|00006|reconnect|INFO|unix:/var/run/ovn/ovnsb_db.sock: connecting...
+2027-01-01T14:07:54.337Z|00007|reconnect|INFO|unix:/var/run/ovn/ovnsb_db.sock: connection attempt failed (No such file or directory)
+2027-01-01T14:07:54.337Z|00008|ovn_northd|INFO|OVN SB IDL reconnected, force recompute.
+2027-01-01T14:07:55.338Z|00009|reconnect|INFO|unix:/var/run/ovn/ovnnb_db.sock: connecting...
+2027-01-01T14:07:55.338Z|00010|reconnect|INFO|unix:/var/run/ovn/ovnnb_db.sock: connected
+2027-01-01T14:07:55.338Z|00011|reconnect|INFO|unix:/var/run/ovn/ovnsb_db.sock: connecting...
+2027-01-01T14:07:55.338Z|00012|reconnect|INFO|unix:/var/run/ovn/ovnsb_db.sock: connected
+2027-01-01T14:07:55.338Z|00013|ovn_northd|INFO|ovn-northd lock acquired. This ovn-northd instance is now active.
+2027-01-01T14:08:04.358Z|00014|memory|INFO|8688 kB peak resident set size after 10.0 seconds
+2027-01-01T14:08:04.358Z|00015|memory|INFO|idl-cells-OVN_Northbound:125 idl-cells-OVN_Southbound:231
+2027-01-01T14:09:09.047Z|00016|memory_trim|INFO|Detected inactivity (last active 30024 ms ago): trimming memory
+2027-01-01T14:16:33.043Z|00017|memory_trim|INFO|Detected inactivity (last active 30014 ms ago): trimming memory
+2027-01-01T14:21:29.043Z|00018|memory_trim|INFO|Detected inactivity (last active 30026 ms ago): trimming memory
+2027-01-01T14:22:06.054Z|00019|memory_trim|INFO|Detected inactivity (last active 30027 ms ago): trimming memory
+2027-01-01T14:23:57.036Z|00020|memory_trim|INFO|Detected inactivity (last active 30020 ms ago): trimming memory
+2027-01-01T14:26:25.047Z|00021|memory_trim|INFO|Detected inactivity (last active 30015 ms ago): trimming memory
+2027-01-01T14:27:39.060Z|00022|memory_trim|INFO|Detected inactivity (last active 30025 ms ago): trimming memory
+2027-01-01T14:28:16.057Z|00023|memory_trim|INFO|Detected inactivity (last active 30015 ms ago): trimming memory
+2027-01-01T14:29:30.041Z|00024|memory_trim|INFO|Detected inactivity (last active 30018 ms ago): trimming memory
