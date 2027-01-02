@@ -1,0 +1,8 @@
+2027-01-02T04:47:56.768Z|00001|vlog|INFO|opened log file /var/log/openvswitch/ovsdb-server.log
+2027-01-02T04:47:56.787Z|00002|ovsdb_server|INFO|ovsdb-server (Open vSwitch) 3.7.1
+2027-01-02T04:48:06.804Z|00003|memory|INFO|8296 kB peak resident set size after 10.0 seconds
+2027-01-02T04:48:06.804Z|00004|memory|INFO|atoms:702 cells:139 json-caches:1 monitors:3 n-weak-refs:0 sessions:2
+2027-01-02T04:51:58.974Z|00001|vlog|INFO|opened log file /var/log/openvswitch/ovsdb-server.log
+2027-01-02T04:51:58.978Z|00002|ovsdb_server|INFO|ovsdb-server (Open vSwitch) 3.7.1
+2027-01-02T04:52:08.981Z|00003|memory|INFO|8728 kB peak resident set size after 10.0 seconds
+2027-01-02T04:52:08.982Z|00004|memory|INFO|atoms:809 cells:241 json-caches:2 monitors:5 n-weak-refs:0 sessions:3
