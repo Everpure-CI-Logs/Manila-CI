@@ -1,0 +1,1 @@
+27213023	a7820ca9dfda4191b17b81ca17724078/pure-devstack-manila-tempest-fa-aio-resolute/f2d4ca0708ce4b4285a11bf760dda391/controller/logs/devstack.journal.gz
