@@ -1,0 +1,43 @@
+AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 127.0.0.1. Set the 'ServerName' directive globally to suppress this message
+[Sat Jan 02 03:47:43.933654 2027] [mpm_event:notice] [pid 14813:tid 14813] AH00489: Apache/2.4.66 (Ubuntu) configured -- resuming normal operations
+[Sat Jan 02 03:47:43.933741 2027] [core:notice] [pid 14813:tid 14813] AH00094: Command line: '/usr/sbin/apache2 -D FOREGROUND'
+[Sat Jan 02 03:48:50.797528 2027] [mpm_event:notice] [pid 14813:tid 14813] AH00492: caught SIGWINCH, shutting down gracefully
+AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 127.0.0.1. Set the 'ServerName' directive globally to suppress this message
+[Sat Jan 02 03:48:50.860853 2027] [mpm_event:notice] [pid 25109:tid 25109] AH00489: Apache/2.4.66 (Ubuntu) configured -- resuming normal operations
+[Sat Jan 02 03:48:50.860924 2027] [core:notice] [pid 25109:tid 25109] AH00094: Command line: '/usr/sbin/apache2 -D FOREGROUND'
+[Sat Jan 02 03:49:10.595218 2027] [mpm_event:notice] [pid 25109:tid 25109] AH00492: caught SIGWINCH, shutting down gracefully
+AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 127.0.0.1. Set the 'ServerName' directive globally to suppress this message
+[Sat Jan 02 03:49:10.659996 2027] [mpm_event:notice] [pid 27077:tid 27077] AH00489: Apache/2.4.66 (Ubuntu) configured -- resuming normal operations
+[Sat Jan 02 03:49:10.660062 2027] [core:notice] [pid 27077:tid 27077] AH00094: Command line: '/usr/sbin/apache2 -D FOREGROUND'
+[Sat Jan 02 03:49:24.059659 2027] [mpm_event:notice] [pid 27077:tid 27077] AH00492: caught SIGWINCH, shutting down gracefully
+AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 127.0.0.1. Set the 'ServerName' directive globally to suppress this message
+[Sat Jan 02 03:49:24.128277 2027] [mpm_event:notice] [pid 29832:tid 29832] AH00489: Apache/2.4.66 (Ubuntu) configured -- resuming normal operations
+[Sat Jan 02 03:49:24.128341 2027] [core:notice] [pid 29832:tid 29832] AH00094: Command line: '/usr/sbin/apache2 -D FOREGROUND'
+[Sat Jan 02 03:49:24.270441 2027] [mpm_event:notice] [pid 29832:tid 29832] AH00492: caught SIGWINCH, shutting down gracefully
+AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 127.0.0.1. Set the 'ServerName' directive globally to suppress this message
+[Sat Jan 02 03:49:24.339291 2027] [mpm_event:notice] [pid 29987:tid 29987] AH00489: Apache/2.4.66 (Ubuntu) configured -- resuming normal operations
+[Sat Jan 02 03:49:24.339352 2027] [core:notice] [pid 29987:tid 29987] AH00094: Command line: '/usr/sbin/apache2 -D FOREGROUND'
+[Sat Jan 02 03:50:41.514935 2027] [mpm_event:notice] [pid 29987:tid 29987] AH00492: caught SIGWINCH, shutting down gracefully
+AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 127.0.0.1. Set the 'ServerName' directive globally to suppress this message
+[Sat Jan 02 03:50:41.579259 2027] [mpm_event:notice] [pid 38413:tid 38413] AH00489: Apache/2.4.66 (Ubuntu) configured -- resuming normal operations
+[Sat Jan 02 03:50:41.579318 2027] [core:notice] [pid 38413:tid 38413] AH00094: Command line: '/usr/sbin/apache2 -D FOREGROUND'
+[Sat Jan 02 03:50:49.486765 2027] [mpm_event:notice] [pid 38413:tid 38413] AH00492: caught SIGWINCH, shutting down gracefully
+AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 127.0.0.1. Set the 'ServerName' directive globally to suppress this message
+[Sat Jan 02 03:50:49.552281 2027] [mpm_event:notice] [pid 42526:tid 42526] AH00489: Apache/2.4.66 (Ubuntu) configured -- resuming normal operations
+[Sat Jan 02 03:50:49.552344 2027] [core:notice] [pid 42526:tid 42526] AH00094: Command line: '/usr/sbin/apache2 -D FOREGROUND'
+[Sat Jan 02 03:51:23.897467 2027] [mpm_event:notice] [pid 42526:tid 42526] AH00492: caught SIGWINCH, shutting down gracefully
+AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 127.0.0.1. Set the 'ServerName' directive globally to suppress this message
+[Sat Jan 02 03:51:23.969346 2027] [mpm_event:notice] [pid 50262:tid 50262] AH00489: Apache/2.4.66 (Ubuntu) OpenSSL/3.5.5 configured -- resuming normal operations
+[Sat Jan 02 03:51:23.969865 2027] [core:notice] [pid 50262:tid 50262] AH00094: Command line: '/usr/sbin/apache2 -D FOREGROUND'
+[Sat Jan 02 03:51:33.847563 2027] [mpm_event:notice] [pid 50262:tid 50262] AH00492: caught SIGWINCH, shutting down gracefully
+AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 127.0.0.1. Set the 'ServerName' directive globally to suppress this message
+[Sat Jan 02 03:51:33.923519 2027] [mpm_event:notice] [pid 51550:tid 51550] AH00489: Apache/2.4.66 (Ubuntu) OpenSSL/3.5.5 configured -- resuming normal operations
+[Sat Jan 02 03:51:33.923532 2027] [core:notice] [pid 51550:tid 51550] AH00094: Command line: '/usr/sbin/apache2 -D FOREGROUND'
+[Sat Jan 02 03:52:33.077549 2027] [mpm_event:notice] [pid 51550:tid 51550] AH00492: caught SIGWINCH, shutting down gracefully
+AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 127.0.0.1. Set the 'ServerName' directive globally to suppress this message
+[Sat Jan 02 03:52:33.150094 2027] [mpm_event:notice] [pid 63557:tid 63557] AH00489: Apache/2.4.66 (Ubuntu) OpenSSL/3.5.5 configured -- resuming normal operations
+[Sat Jan 02 03:52:33.150106 2027] [core:notice] [pid 63557:tid 63557] AH00094: Command line: '/usr/sbin/apache2 -D FOREGROUND'
+[Sat Jan 02 03:52:58.806533 2027] [mpm_event:notice] [pid 63557:tid 63557] AH00492: caught SIGWINCH, shutting down gracefully
+AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 127.0.0.1. Set the 'ServerName' directive globally to suppress this message
+[Sat Jan 02 03:52:58.882701 2027] [mpm_event:notice] [pid 71160:tid 71160] AH00489: Apache/2.4.66 (Ubuntu) OpenSSL/3.5.5 configured -- resuming normal operations
+[Sat Jan 02 03:52:58.882714 2027] [core:notice] [pid 71160:tid 71160] AH00094: Command line: '/usr/sbin/apache2 -D FOREGROUND'

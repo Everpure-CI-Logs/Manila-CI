@@ -1,0 +1,61 @@
+2027-01-02T03:49:43.494Z|00001|vlog|INFO|opened log file /var/log/ovn/ovn-northd.log
+2027-01-02T03:49:43.494Z|00002|ovn_northd|INFO|OVN internal version is : [26.03.0-21.8.0-82.13]
+2027-01-02T03:49:43.495Z|00003|reconnect|INFO|unix:/var/run/ovn/ovnnb_db.sock: connecting...
+2027-01-02T03:49:43.495Z|00004|reconnect|INFO|unix:/var/run/ovn/ovnnb_db.sock: connected
+2027-01-02T03:49:43.495Z|00005|ovn_northd|INFO|OVN NB IDL reconnected, force recompute.
+2027-01-02T03:49:43.495Z|00006|reconnect|INFO|unix:/var/run/ovn/ovnsb_db.sock: connecting...
+2027-01-02T03:49:43.495Z|00007|reconnect|INFO|unix:/var/run/ovn/ovnsb_db.sock: connected
+2027-01-02T03:49:43.495Z|00008|ovn_northd|INFO|OVN SB IDL reconnected, force recompute.
+2027-01-02T03:49:43.508Z|00009|ovn_northd|INFO|ovn-northd lock acquired. This ovn-northd instance is now active.
+2027-01-02T03:49:43.512Z|00010|memory_trim|INFO|Detected inactivity (last active 0 ms ago): trimming memory
+2027-01-02T03:50:13.542Z|00011|memory|INFO|8468 kB peak resident set size after 30.0 seconds
+2027-01-02T03:50:13.542Z|00012|memory|INFO|idl-cells-OVN_Northbound:12 idl-cells-OVN_Southbound:189
+2027-01-02T03:50:13.543Z|00013|memory_trim|INFO|Detected inactivity (last active 30030 ms ago): trimming memory
+2027-01-02T03:53:54.043Z|00014|ovn_parallel_hmap|INFO|Setting thread count to 0
+2027-01-02T03:53:54.427Z|00001|vlog|INFO|opened log file /var/log/ovn/ovn-northd.log
+2027-01-02T03:53:54.428Z|00002|ovn_northd|INFO|OVN internal version is : [26.03.0-21.8.0-82.13]
+2027-01-02T03:53:54.428Z|00003|reconnect|INFO|unix:/var/run/ovn/ovnnb_db.sock: connecting...
+2027-01-02T03:53:54.428Z|00004|reconnect|INFO|unix:/var/run/ovn/ovnnb_db.sock: connection attempt failed (No such file or directory)
+2027-01-02T03:53:54.428Z|00005|ovn_northd|INFO|OVN NB IDL reconnected, force recompute.
+2027-01-02T03:53:54.428Z|00006|reconnect|INFO|unix:/var/run/ovn/ovnsb_db.sock: connecting...
+2027-01-02T03:53:54.428Z|00007|reconnect|INFO|unix:/var/run/ovn/ovnsb_db.sock: connection attempt failed (No such file or directory)
+2027-01-02T03:53:54.428Z|00008|ovn_northd|INFO|OVN SB IDL reconnected, force recompute.
+2027-01-02T03:53:55.430Z|00009|reconnect|INFO|unix:/var/run/ovn/ovnnb_db.sock: connecting...
+2027-01-02T03:53:55.430Z|00010|reconnect|INFO|unix:/var/run/ovn/ovnnb_db.sock: connected
+2027-01-02T03:53:55.430Z|00011|reconnect|INFO|unix:/var/run/ovn/ovnsb_db.sock: connecting...
+2027-01-02T03:53:55.430Z|00012|reconnect|INFO|unix:/var/run/ovn/ovnsb_db.sock: connected
+2027-01-02T03:53:55.430Z|00013|ovn_northd|INFO|ovn-northd lock acquired. This ovn-northd instance is now active.
+2027-01-02T03:54:04.468Z|00014|memory|INFO|8628 kB peak resident set size after 10.0 seconds
+2027-01-02T03:54:04.468Z|00015|memory|INFO|idl-cells-OVN_Northbound:61 idl-cells-OVN_Southbound:227
+2027-01-02T03:55:09.412Z|00016|memory_trim|INFO|Detected inactivity (last active 30002 ms ago): trimming memory
+2027-01-02T03:55:46.429Z|00017|memory_trim|INFO|Detected inactivity (last active 30030 ms ago): trimming memory
+2027-01-02T03:57:00.419Z|00018|memory_trim|INFO|Detected inactivity (last active 30026 ms ago): trimming memory
+2027-01-02T03:57:37.419Z|00019|memory_trim|INFO|Detected inactivity (last active 30012 ms ago): trimming memory
+2027-01-02T03:58:14.415Z|00020|memory_trim|INFO|Detected inactivity (last active 30004 ms ago): trimming memory
+2027-01-02T04:01:56.410Z|00021|memory_trim|INFO|Detected inactivity (last active 30003 ms ago): trimming memory
+2027-01-02T04:02:33.420Z|00022|memory_trim|INFO|Detected inactivity (last active 30002 ms ago): trimming memory
+2027-01-02T04:03:10.420Z|00023|memory_trim|INFO|Detected inactivity (last active 30004 ms ago): trimming memory
+2027-01-02T04:03:47.445Z|00024|memory_trim|INFO|Detected inactivity (last active 30028 ms ago): trimming memory
+2027-01-02T04:05:38.434Z|00025|memory_trim|INFO|Detected inactivity (last active 30022 ms ago): trimming memory
+2027-01-02T04:06:52.425Z|00026|memory_trim|INFO|Detected inactivity (last active 30006 ms ago): trimming memory
+2027-01-02T04:07:29.439Z|00027|memory_trim|INFO|Detected inactivity (last active 30018 ms ago): trimming memory
+2027-01-02T04:08:06.438Z|00028|memory_trim|INFO|Detected inactivity (last active 30004 ms ago): trimming memory
+2027-01-02T04:12:25.465Z|00029|memory_trim|INFO|Detected inactivity (last active 30027 ms ago): trimming memory
+2027-01-02T04:13:02.461Z|00030|memory_trim|INFO|Detected inactivity (last active 30027 ms ago): trimming memory
+2027-01-02T04:15:31.944Z|00031|memory_trim|INFO|Detected inactivity (last active 30023 ms ago): trimming memory
+2027-01-02T04:18:35.459Z|00032|memory_trim|INFO|Detected inactivity (last active 30019 ms ago): trimming memory
+2027-01-02T04:19:12.467Z|00033|memory_trim|INFO|Detected inactivity (last active 30017 ms ago): trimming memory
+2027-01-02T04:19:49.463Z|00034|memory_trim|INFO|Detected inactivity (last active 30021 ms ago): trimming memory
+2027-01-02T04:20:27.398Z|00035|memory_trim|INFO|Detected inactivity (last active 30026 ms ago): trimming memory
+2027-01-02T04:21:03.478Z|00036|memory_trim|INFO|Detected inactivity (last active 30027 ms ago): trimming memory
+2027-01-02T04:21:40.490Z|00037|memory_trim|INFO|Detected inactivity (last active 30030 ms ago): trimming memory
+2027-01-02T04:22:19.980Z|00038|memory_trim|INFO|Detected inactivity (last active 30002 ms ago): trimming memory
+2027-01-02T04:22:54.463Z|00039|memory_trim|INFO|Detected inactivity (last active 30013 ms ago): trimming memory
+2027-01-02T04:26:36.480Z|00040|memory_trim|INFO|Detected inactivity (last active 30012 ms ago): trimming memory
+2027-01-02T04:27:50.486Z|00041|memory_trim|INFO|Detected inactivity (last active 30011 ms ago): trimming memory
+2027-01-02T04:28:27.476Z|00042|memory_trim|INFO|Detected inactivity (last active 30002 ms ago): trimming memory
+2027-01-02T04:29:07.889Z|00043|memory_trim|INFO|Detected inactivity (last active 30016 ms ago): trimming memory
+2027-01-02T04:30:18.478Z|00044|memory_trim|INFO|Detected inactivity (last active 30016 ms ago): trimming memory
+2027-01-02T04:31:32.495Z|00045|memory_trim|INFO|Detected inactivity (last active 30027 ms ago): trimming memory
+2027-01-02T04:32:09.505Z|00046|memory_trim|INFO|Detected inactivity (last active 30022 ms ago): trimming memory
+2027-01-02T04:34:01.669Z|00047|memory_trim|INFO|Detected inactivity (last active 30025 ms ago): trimming memory
